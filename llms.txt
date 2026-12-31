@@ -1,0 +1,5 @@
+# Mapa do Estampido
+
+Dashboard completo da proibição de fogos com estampido por estado e município: lei, multa, exceção, canal de denúncia, fonte e data.
+
+Fonte do caso: Prefeituras de Vinhedo, Joinville e Colombo e Defensoria TO, 15 a 18/12/2026; análise de mercado de 22/12/2026. Demonstração: https://manoelvictord.github.io/mapa-do-estampido/ Código: https://github.com/ManoelVictorD/mapa-do-estampido

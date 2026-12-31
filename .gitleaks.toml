@@ -1,0 +1,4 @@
+title = "mapa-do-estampido"
+
+[extend]
+useDefault = true

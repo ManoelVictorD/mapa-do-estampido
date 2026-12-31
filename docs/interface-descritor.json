@@ -1,0 +1,32 @@
+{
+  "nome": "mapa-do-estampido",
+  "tipo_interface": "BI & Dashboards",
+  "secoes": [
+    "mapa-papel",
+    "formulario",
+    "abas-bi",
+    "kpis",
+    "mapa-uf",
+    "tabela",
+    "metodologia",
+    "veredito"
+  ],
+  "header_nav": "abas-mapa",
+  "cards": {
+    "geometria": "grade-kpi-mapa",
+    "raio": "10px",
+    "sombra": "leve",
+    "colunas": 4
+  },
+  "tipografia": {
+    "display": "Georgia",
+    "corpo": "Trebuchet",
+    "escala": "1.25"
+  },
+  "espacamento": {
+    "ritmo": "18px",
+    "container": "1400px"
+  },
+  "grafico": "barras-mapa-grade",
+  "rolagem": "dashboard-abas"
+}
