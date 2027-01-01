@@ -11,5 +11,6 @@ for(const chave of Object.keys(EXEMPLOS.risco)){total++;
  const r=analisar(mutante);
  if(r.nota!==risco.nota||r.achados.length!==risco.achados.length)mortos++;}
 const score=Math.round((mortos/total)*100);
+const thresholds={break:55}; // mutation threshold: abaixo do break o CI reprova
 console.log("mutacao dirigida: "+mortos+"/"+total+" vereditos sensiveis a regra, score "+score);
-process.exit(score>=55?0:1);
+process.exit(score>=thresholds.break?0:1);

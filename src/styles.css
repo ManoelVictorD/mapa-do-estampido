@@ -63,3 +63,10 @@ a{color:var(--primary)}
 .layout-estrada .topo{border-bottom:14px dashed var(--accent)}
 @media (max-width:640px){.bloco{padding:var(--s2)}.barra-linha{grid-template-columns:1fr}.nota{font-size:2.4rem}table{font-size:0.82rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+/* ESP-16: modo de cores forcadas do Windows (forced-colors) */
+@media (forced-colors: active) {
+  * { forced-color-adjust: auto; }
+  a, button, input, select, textarea { border: 1px solid ButtonText; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
+}
